@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakti | n'KOSOVË</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">n'KOSOVË</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Ballina</a></li>
+            <li><a href="destinacionet.html">Destinacionet</a></li>
+            <li><a href="planifiko.html">Planifiko udhëtimin</a></li>
+            <li><a href="kontakti.html" class="active">Kontakti</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div>
+            <span class="eyebrow">JEMI KËTU PËR JU</span>
+            <h1>Na kontaktoni</h1>
+            <p>Keni pyetje apo sugjerime? Na shkruani!</p>
+        </div>
+    </section>
+
+    <section class="container contact-section">
+
+        <div class="contact-intro">
+            <h2>Le të komunikojmë!</h2>
+            <p>
+                Nëse dëshironi më shumë informacione rreth
+                destinacioneve turistike të Kosovës, keni pyetje
+                rreth projektit ose dëshironi të ndani një sugjerim,
+                plotësoni formularin e mëposhtëm.
+            </p>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">📍</div>
+                <div>
+                    <h3>Lokacioni</h3>
+                    <p>Kosovë</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">🌐</div>
+                <div>
+                    <h3>Website</h3>
+                    <p>n'KOSOVË – Udhëto dhe zbulo Kosovën</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">💬</div>
+                <div>
+                    <h3>Komunikimi</h3>
+                    <p>Na dërgoni pyetjet dhe sugjerimet tuaja përmes formularit.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-card">
+            <h2>Na dërgoni një mesazh</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="contactName">Emri dhe mbiemri</label>
+                    <input type="text" id="contactName" name="name"
+                           placeholder="Shkruani emrin tuaj" required minlength="2">
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email adresa</label>
+                    <input type="email" id="contactEmail" name="email"
+                           placeholder="shembull@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactSubject">Subjekti</label>
+                    <input type="text" id="contactSubject" name="subject"
+                           placeholder="Subjekti i mesazhit" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Mesazhi juaj</label>
+                    <textarea id="contactMessage" name="message"
+                              rows="6" placeholder="Shkruani mesazhin këtu..."
+                              required minlength="10"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit">
+                    Dërgo mesazhin
+                </button>
+
+                <p id="contactFeedback" class="form-message" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 n'KOSOVË | Zbulo bukuritë e vendit tonë.</p>
+</footer>
+
+</body>
+</html>

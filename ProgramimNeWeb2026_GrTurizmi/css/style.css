@@ -1,0 +1,800 @@
+
+/* =====================================
+   n'KOSOVË - CSS KRYESORE
+   Ngjyra: Nuanca të kaltra dhe ari
+===================================== */
+
+:root {
+    --green: #2463A6;
+    --green-dark: #12345A;
+    --green-light: #EAF2FA;
+    --gold: #E5A52B;
+    --gold-dark: #BD8118;
+    --white: #FFFFFF;
+    --background: #F5F8FC;
+    --text: #26364A;
+    --muted: #58697D;
+    --border: #D8E3EF;
+    --shadow: 0 5px 20px rgba(18, 52, 90, .09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.site-header {
+    background: var(--green-dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0,0,0,.15);
+}
+
+.navbar {
+    max-width: 1300px;
+    width: 92%;
+    min-height: 76px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    color: white;
+    background: transparent;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* BUTONAT */
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #252A20;
+}
+
+.btn-gold:hover {
+    background: #F1BD55;
+    transform: translateY(-2px);
+}
+
+/* SLIDESHOW */
+
+.slideshow {
+    height: 570px;
+    position: relative;
+    overflow: hidden;
+    background: #243A50;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.20)
+    );
+}
+
+.slide-caption {
+    position: relative;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    max-width: 850px;
+    z-index: 1;
+}
+
+.slide-caption span {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.slide-caption h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    margin: 12px 0;
+    color: white;
+}
+
+.slide-caption p {
+    font-size: 19px;
+    color: white;
+}
+
+.slide-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,.45);
+    border: 1px solid rgba(255,255,255,.4);
+    color: white;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.slide-arrow:hover {
+    background: var(--gold);
+    color: #222;
+}
+
+.slide-arrow.prev {
+    left: 25px;
+}
+
+.slide-arrow.next {
+    right: 25px;
+}
+
+.slide-dots {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    z-index: 5;
+}
+
+.slide-dot {
+    width: 11px;
+    height: 11px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255,255,255,.65);
+    cursor: pointer;
+}
+
+.slide-dot.active {
+    background: var(--gold);
+    transform: scale(1.3);
+}
+
+/* BALLINA */
+
+.welcome-section {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 50px;
+    align-items: center;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.eyebrow {
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.welcome-text h2,
+.section-heading h2 {
+    color: var(--green);
+    font-size: 32px;
+    margin: 12px 0 20px;
+}
+
+.welcome-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.welcome-text .btn {
+    margin-top: 12px;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.home-feature {
+    padding: 70px 0;
+    background: var(--green-light);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--muted);
+}
+
+.home-cta {
+    margin-top: 65px;
+    margin-bottom: 65px;
+    padding: 45px 25px;
+    text-align: center;
+    background: var(--green);
+    color: white;
+    border-radius: 15px;
+}
+
+.home-cta h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.home-cta p {
+    color: #F0F5FA;
+    margin-bottom: 23px;
+}
+
+/* TITULLI I FAQEVE */
+
+.page-banner {
+    min-height: 260px;
+    background: linear-gradient(
+        120deg,
+        var(--green-dark),
+        var(--green)
+    );
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.page-banner h1 {
+    color: white;
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 10px 0;
+}
+
+.page-banner p {
+    color: #EDF4FA;
+    font-size: 17px;
+}
+
+.page-banner .eyebrow {
+    color: var(--gold);
+}
+
+/* DESTINACIONET */
+
+.destinations-section {
+    padding-top: 65px;
+    padding-bottom: 70px;
+}
+
+.destination-tools {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.destination-tools input {
+    flex: 1;
+    max-width: 450px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 27px;
+}
+
+.destination-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(18,52,90,.13);
+}
+
+.destination-image {
+    height: 225px;
+    overflow: hidden;
+    position: relative;
+}
+
+.destination-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s;
+}
+
+.destination-card:hover .destination-image img {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 23px;
+}
+
+.card-location {
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.card-body h2 {
+    color: var(--green);
+    font-size: 22px;
+    margin: 9px 0;
+}
+
+.card-body p {
+    color: var(--muted);
+    min-height: 100px;
+    margin-bottom: 18px;
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #B33C3C;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+
+.favorite-btn.selected {
+    background: #B33C3C;
+    color: white;
+}
+
+/* KONTAKTI - NGJYRA DHE LEXUESHMËRIA */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 45px;
+    padding-top: 65px;
+    padding-bottom: 75px;
+    align-items: start;
+}
+
+.contact-intro h2,
+.contact-form-card h2 {
+    color: var(--green-dark);
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.contact-intro > p {
+    color: #3E4D60;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.contact-info-card {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 19px;
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--green);
+    border-radius: 9px;
+    margin-bottom: 16px;
+}
+
+.contact-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    background: var(--green-light);
+    border-radius: 50%;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.contact-info-card h3 {
+    color: var(--green-dark);
+    font-size: 16px;
+}
+
+.contact-info-card p {
+    color: #414D5D;
+    font-size: 14px;
+}
+
+.contact-form-card,
+.planner-card {
+    background: white;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form-card h2 {
+    border-bottom: 2px solid var(--green-light);
+    padding-bottom: 15px;
+}
+
+/* FORMULARËT */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #263D55;
+    font-weight: 700;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #B9C9DA;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #25364A;
+    font-size: 15px;
+    outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #707D8D;
+    opacity: 1;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(36,99,166,.13);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-submit {
+    width: 100%;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-weight: 600;
+    color: var(--green-dark);
+}
+
+.form-message.error {
+    color: #B42318;
+}
+
+.form-message.success {
+    color: #176B50;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* PLANIFIKIMI */
+
+.planner-section {
+    max-width: 850px;
+    padding-top: 55px;
+    padding-bottom: 75px;
+}
+
+.planner-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.planner-intro h2 {
+    color: var(--green);
+    font-size: 28px;
+}
+
+.planner-intro p {
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+.planner-result {
+    background: var(--green-light);
+    border-left: 5px solid var(--green);
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 25px;
+    color: #25364A;
+}
+
+.planner-result h3 {
+    color: var(--green-dark);
+    margin-bottom: 12px;
+}
+
+.planner-result p {
+    margin-bottom: 7px;
+}
+
+/* MESAZHI I DESTINACIONEVE */
+
+.destination-message {
+    background: var(--green-light);
+    text-align: center;
+    padding: 35px;
+    border-radius: 12px;
+    margin-top: 45px;
+}
+
+.destination-message h2 {
+    color: var(--green);
+}
+
+.destination-message p {
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #12345A;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.site-footer p {
+    color: #F0F5FA;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        background: var(--green-dark);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .welcome-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .welcome-image img {
+        height: 270px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .slideshow {
+        height: 430px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-tools {
+        flex-direction: column;
+    }
+
+    .destination-tools input {
+        max-width: 100%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form-card,
+    .planner-card {
+        padding: 22px;
+    }
+
+    .slide-arrow {
+        width: 37px;
+        height: 37px;
+    }
+
+    .slide-arrow.prev {
+        left: 10px;
+    }
+
+    .slide-arrow.next {
+        right: 10px;
+    }
+
+}

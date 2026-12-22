@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planifiko udhëtimin | n'KOSOVË</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">n'KOSOVË</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Ballina</a></li>
+            <li><a href="destinacionet.html">Destinacionet</a></li>
+            <li><a href="planifiko.html" class="active">Planifiko udhëtimin</a></li>
+            <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div>
+            <span class="eyebrow">PËRGATIT AVENTURËN</span>
+            <h1>Planifiko udhëtimin tënd</h1>
+            <p>Zgjidh destinacionin dhe organizo vizitën tënde në Kosovë.</p>
+        </div>
+    </section>
+
+    <section class="container planner-section">
+
+        <div class="planner-intro">
+            <h2>Udhëtimi yt fillon këtu!</h2>
+            <p>
+                Plotëso të dhënat e mëposhtme për të krijuar
+                një përmbledhje të udhëtimit që dëshiron të realizosh.
+            </p>
+        </div>
+
+        <div class="planner-card">
+            <form id="plannerForm">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="travelerName">Emri dhe mbiemri</label>
+                        <input type="text" id="travelerName" required
+                               placeholder="Emri juaj">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="travelerEmail">Email adresa</label>
+                        <input type="email" id="travelerEmail" required
+                               placeholder="email@example.com">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tripDestination">Zgjidh destinacionin</label>
+                    <select id="tripDestination" required>
+                        <option value="">-- Zgjidh destinacionin --</option>
+                        <option value="Prizreni">Prizreni</option>
+                        <option value="Gryka e Rugovës">Gryka e Rugovës</option>
+                        <option value="Brezovica">Brezovica</option>
+                        <option value="Ujëvarat e Mirushës">Ujëvarat e Mirushës</option>
+                        <option value="Shpella e Gadimes">Shpella e Gadimes</option>
+                        <option value="Kalaja e Novobërdës">Kalaja e Novobërdës</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tripDate">Data e udhëtimit</label>
+                        <input type="date" id="tripDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="peopleCount">Numri i personave</label>
+                        <input type="number" id="peopleCount"
+                               min="1" max="50" value="2" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="transport">Mënyra e transportit</label>
+                    <select id="transport" required>
+                        <option value="">-- Zgjidh transportin --</option>
+                        <option value="Vetura personale">Vetura personale</option>
+                        <option value="Autobus">Autobus</option>
+                        <option value="Transport i organizuar">Transport i organizuar</option>
+                        <option value="Tjetër">Tjetër</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tripNotes">Shënime shtesë (opsionale)</label>
+                    <textarea id="tripNotes" rows="4"
+                              placeholder="Shkruani kërkesat ose aktivitetet që ju interesojnë..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit">
+                    Krijo planin tim
+                </button>
+
+            </form>
+
+            <div id="plannerResult" class="planner-result" hidden aria-live="polite"></div>
+        </div>
+
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 n'KOSOVË | Zbulo bukuritë e vendit tonë.</p>
+</footer>
+
+</body>
+</html>

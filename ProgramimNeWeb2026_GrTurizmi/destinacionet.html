@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Eksploroni destinacionet më të bukura turistike të Kosovës.">
+    <title>Destinacionet | n'KOSOVË</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">n'KOSOVË</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Ballina</a></li>
+            <li><a href="destinacionet.html" class="active">Destinacionet</a></li>
+            <li><a href="planifiko.html">Planifiko udhëtimin</a></li>
+            <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <div>
+            <span class="eyebrow">ZBULO KOSOVËN</span>
+            <h1>Destinacionet turistike</h1>
+            <p>Gjej vendin tënd të preferuar dhe zbulo bukuritë e Kosovës.</p>
+        </div>
+    </section>
+
+    <section class="container destinations-section">
+
+        <div class="section-heading">
+            <h2>Eksploro destinacionet</h2>
+            <p>Zgjidh një destinacion për të mësuar më shumë rreth tij.</p>
+        </div>
+
+        <div class="destination-tools">
+            <input
+                type="search"
+                id="destinationSearch"
+                placeholder="Kërko destinacionin..."
+                aria-label="Kërko destinacionin"
+            >
+            <button class="btn btn-primary" id="showAllFavorites">
+                Të preferuarat ♡
+            </button>
+        </div>
+
+        <p id="searchMessage" class="form-message" aria-live="polite"></p>
+
+        <div class="destination-grid">
+
+            <article class="destination-card" data-name="prizreni">
+                <div class="destination-image">
+                    <img src="images/prizreni.jpg" alt="Qyteti i Prizrenit">
+                    <button class="favorite-btn" data-favorite="prizreni" aria-label="Ruaj Prizrenin">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Prizren</span>
+                    <h2>Prizreni</h2>
+                    <p>Qytet historik me Shadërvanin, Kalanë, urat dhe trashëgiminë kulturore.</p>
+                    <a href="detajet.html?destinacioni=prizreni" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-name="rugova">
+                <div class="destination-image">
+                    <img src="images/rugova.jpg" alt="Gryka e Rugovës">
+                    <button class="favorite-btn" data-favorite="rugova" aria-label="Ruaj Rugovën">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Pejë</span>
+                    <h2>Gryka e Rugovës</h2>
+                    <p>Kanion malor me peizazhe mbresëlënëse, ecje malore dhe aktivitete aventureske.</p>
+                    <a href="detajet.html?destinacioni=rugova" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-name="brezovica">
+                <div class="destination-image">
+                    <img src="images/brezovica.jpg" alt="Brezovica">
+                    <button class="favorite-btn" data-favorite="brezovica" aria-label="Ruaj Brezovicën">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Shtërpcë</span>
+                    <h2>Brezovica</h2>
+                    <p>Destinacion malor në Sharri, i njohur për skijim dhe pushime në natyrë.</p>
+                    <a href="detajet.html?destinacioni=brezovica" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-name="mirusha">
+                <div class="destination-image">
+                    <img src="images/mirusha.jpg" alt="Ujëvarat e Mirushës">
+                    <button class="favorite-btn" data-favorite="mirusha" aria-label="Ruaj Mirushën">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Klinë, Malishevë dhe Rahovec</span>
+                    <h2>Ujëvarat e Mirushës</h2>
+                    <p>Kanion natyror me ujëvara, liqene dhe peizazhe të veçanta.</p>
+                    <a href="detajet.html?destinacioni=mirusha" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-name="gadime">
+                <div class="destination-image">
+                    <img src="images/gadime.jpg" alt="Shpella e Gadimes">
+                    <button class="favorite-btn" data-favorite="gadime" aria-label="Ruaj Gadimen">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Gadime e Ulët, Lipjan</span>
+                    <h2>Shpella e Gadimes</h2>
+                    <p>Shpellë e njohur për kristalet e aragonitit dhe formacionet nëntokësore.</p>
+                    <a href="detajet.html?destinacioni=gadime" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+            <article class="destination-card" data-name="novoberde">
+                <div class="destination-image">
+                    <img src="images/novoberde.jpg" alt="Kalaja e Novobërdës">
+                    <button class="favorite-btn" data-favorite="novoberde" aria-label="Ruaj Novobërdën">♡</button>
+                </div>
+                <div class="card-body">
+                    <span class="card-location">📍 Novobërdë</span>
+                    <h2>Kalaja e Novobërdës</h2>
+                    <p>Monument mesjetar që dëshmon historinë e një qendre të rëndësishme minerare.</p>
+                    <a href="detajet.html?destinacioni=novoberde" class="btn btn-primary">Mëso më shumë →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 n'KOSOVË | Zbulo bukuritë e vendit tonë.</p>
+</footer>
+
+</body>
+</html>

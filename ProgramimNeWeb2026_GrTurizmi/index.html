@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Udhëto në Kosovë dhe zbulo bukuritë natyrore, historike dhe kulturore të vendit tonë.">
+    <title>Ballina | n'KOSOVË</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">n'KOSOVË</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Hap menynë">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Ballina</a></li>
+            <li><a href="destinacionet.html">Destinacionet</a></li>
+            <li><a href="planifiko.html">Planifiko udhëtimin</a></li>
+            <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="slideshow" aria-label="Qytetet e Kosovës">
+        <div class="slide active"
+             style="background-image:url('images/slideshow/prizreni.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Prizreni</h1>
+                <p>Historia dhe kultura në zemër të Kosovës.</p>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:url('images/slideshow/prishtina.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Prishtina</h1>
+                <p>Kryeqyteti modern dhe energjia e vendit.</p>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:url('images/slideshow/peja.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Peja</h1>
+                <p>Porta drejt bukurive të Bjeshkëve të Nemuna.</p>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:url('images/slideshow/gjakova.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Gjakova</h1>
+                <p>Tradita, zejtarët dhe Çarshia e Vjetër.</p>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:url('images/slideshow/ferizaj.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Ferizaj</h1>
+                <p>Një qytet me kulturë dhe histori të veçantë.</p>
+            </div>
+        </div>
+
+        <div class="slide"
+             style="background-image:url('images/slideshow/gjilani.jpg')">
+            <div class="slide-caption">
+                <span>ZBULO KOSOVËN</span>
+                <h1>Gjilani</h1>
+                <p>Mikpritje dhe tradita në Anamoravë.</p>
+            </div>
+        </div>
+
+        <button class="slide-arrow prev" id="prevSlide" aria-label="Fotografia paraprake">❮</button>
+        <button class="slide-arrow next" id="nextSlide" aria-label="Fotografia tjetër">❯</button>
+
+        <div class="slide-dots" id="slideDots"></div>
+    </section>
+
+    <section class="welcome-section container">
+        <div class="welcome-text">
+            <span class="eyebrow">MIRË SE VINI</span>
+            <h2>Mirë se vini në Kosovë!</h2>
+            <p>
+                Kosova është një vend me bukuri të jashtëzakonshme
+                natyrore, qytete historike, trashëgimi të pasur
+                kulturore dhe tradita të veçanta. Nga malet madhështore
+                dhe ujëvarat e bukura deri te qytetet me histori
+                shumëvjeçare, çdo vizitë ofron përvoja të paharrueshme.
+            </p>
+            <p>
+                Mikpritja e njerëzve, ushqimi tradicional dhe
+                peizazhet e ndryshme e bëjnë Kosovën një destinacion
+                që ia vlen të zbulohet.
+            </p>
+            <a href="destinacionet.html" class="btn btn-primary">
+                Eksploro destinacionet →
+            </a>
+        </div>
+
+        <div class="welcome-image">
+            <img src="images/prizreni.jpg" alt="Pamje e bukur e Kosovës">
+        </div>
+    </section>
+
+    <section class="home-feature">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">PËRVOJA JUAJ</span>
+                <h2>Çfarë mund të përjetoni në Kosovë?</h2>
+                <p>Njihuni me mundësitë që ofron vendi ynë për vizitorët.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🏔️</div>
+                    <h3>Natyra dhe aventurat</h3>
+                    <p>Eksploroni male, kanione, liqene dhe ujëvara.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🏛️</div>
+                    <h3>Historia dhe kultura</h3>
+                    <p>Vizitoni monumente, kala dhe qytete historike.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">🍽️</div>
+                    <h3>Ushqimi tradicional</h3>
+                    <p>Provoni specialitetet vendore dhe mikpritjen kosovare.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="home-cta container">
+        <h2>Planifiko aventurën tënde!</h2>
+        <p>Zgjidh destinacionin dhe përgatitu për të zbuluar Kosovën.</p>
+        <a href="planifiko.html" class="btn btn-gold">Planifiko udhëtimin</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 n'KOSOVË | Zbulo bukuritë e vendit tonë.</p>
+</footer>
+
+</body>
+</html>

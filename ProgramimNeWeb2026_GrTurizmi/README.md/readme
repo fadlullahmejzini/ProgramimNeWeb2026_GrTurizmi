@@ -1,0 +1,151 @@
+# PROJEKTI: UDHËTO NË KOSOVË
+
+## 1. Tema dhe qëllimi i projektit
+
+**Tema:** Udhëto në Kosovë
+
+**Autorët:**
+1. Fadlullah Mejzini
+2. Agon Uka
+
+### Qëllimi i projektit
+
+Qëllimi i këtij projekti është krijimi i një ueb-faqeje turistike me temën **“Udhëto në Kosovë”**, e cila synon të promovojë Kosovën si destinacion turistik dhe të informojë vizitorët rreth bukurive natyrore, vendeve historike, monumenteve kulturore dhe qyteteve të saj.
+
+Përmes kësaj ueb-faqeje, përdoruesit kanë mundësi të eksplorojnë destinacione të ndryshme turistike, të shikojnë fotografi dhe përshkrime të vendeve, të marrin informacione të dobishme dhe të planifikojnë udhëtimet e tyre.
+
+Projekti është realizuar me qëllim që të krijohet një platformë moderne, funksionale dhe e lehtë për përdorim, duke zbatuar njohuritë e fituara në lëndën Programimi në Web.
+
+---
+
+## 2. Teknologjitë e përdorura
+
+Për zhvillimin e projektit janë përdorur këto teknologji:
+
+- **HTML5** – Është përdorur për krijimin e strukturës dhe organizimin e përmbajtjes së faqeve.
+- **CSS3** – Është përdorur për dizajnimin e faqeve, ngjyrat, fontet, pozicionimin e elementeve dhe përshtatjen e pamjes vizuale.
+- **JavaScript** – Është përdorur për realizimin e funksionaliteteve interaktive, manipulimin e elementeve HTML dhe validimin e formularëve.
+
+---
+
+## 3. Mënyra e hapjes dhe ekzekutimit të projektit
+
+Për hapjen dhe ekzekutimin e projektit duhet të ndiqen këta hapa:
+
+1. Shkarkohet projekti ose klonohet nga repository në GitHub.
+2. Hapet programi **Visual Studio Code**.
+3. Përmes opsionit **File → Open Folder** hapet folderi ku gjendet projekti.
+4. Kontrollohet që të gjithë skedarët HTML, CSS dhe JavaScript të jenë të vendosur në folderët përkatës.
+5. Hapet skedari `index.html` (ose faqja kryesore e projektit).
+6. Për një ekzekutim më të lehtë rekomandohet përdorimi i shtesës **Live Server** në Visual Studio Code.
+7. Klikohet me të djathtën mbi skedarin `index.html` dhe përzgjidhet **Open with Live Server**.
+
+Pas këtyre hapave, projekti hapet në shfletuesin e internetit dhe përdoruesi mund të navigojë nëpër faqet dhe funksionalitetet e tij.
+
+---
+
+## 4. Përshkrimi i tri funksioneve JavaScript
+
+Në projekt është përdorur JavaScript për të mundësuar ndërveprimin e përdoruesve me ueb-faqen. Tri funksionalitetet kryesore janë:
+
+### 4.1. Slideshow i fotografive në ballinë
+
+Ky funksionalitet mundëson shfaqjen automatike të fotografive të ndryshme të qyteteve dhe destinacioneve turistike të Kosovës në faqen kryesore.
+
+- Fotografitë ndërrohen automatikisht çdo 15 sekonda.
+- Përdoren fotografi të ndryshme për të prezantuar bukuritë e Kosovës.
+- Përmirëson pamjen vizuale dhe përvojën e përdoruesit.
+- E bën ballinën më dinamike dhe tërheqëse.
+
+### 4.2. Kërkimi dhe filtrimi i destinacioneve
+
+Ky funksionalitet u mundëson përdoruesve të gjejnë më lehtë destinacionet turistike që dëshirojnë të vizitojnë.
+
+- Mundëson kërkimin e destinacioneve sipas emrit.
+- Ndihmon në gjetjen më të shpejtë të informacioneve për vendet turistike.
+- Përmirëson organizimin dhe navigimin në faqen e destinacioneve.
+- Lehtëson përdorimin e platformës.
+
+### 4.3. Planifikimi i udhëtimit dhe validimi i formularit
+
+Ky funksionalitet mundëson plotësimin e një formulari për planifikimin e udhëtimit.
+
+- Përdoruesi mund të plotësojë të dhënat e kërkuara për udhëtimin.
+- JavaScript kontrollon plotësimin e fushave të detyrueshme.
+- Në rast të të dhënave të paplotësuara ose të pasakta shfaqen mesazhe informuese.
+- Pas plotësimit të saktë të formularit, përdoruesi merr një njoftim për konfirmimin e veprimit.
+
+---
+
+## 5. Ndarja e punës ndërmjet anëtarëve
+
+Projekti është realizuar nga dy anëtarë, të cilët kanë bashkëpunuar gjatë fazave të planifikimit, zhvillimit, dizajnimit dhe testimit.
+
+Detyrat janë ndarë në mënyrë që të dy anëtarët të kontribuojnë në realizimin e projektit.
+
+| Anëtari | Pjesa e realizuar | Commit-et përkatëse |
+|---|---|---|
+| Fadlullah Mejzini | Krijimi dhe strukturimi i faqeve HTML, dizajnimi i elementeve CSS dhe kontributi në funksionalitetet JavaScript. | Të plotësohen sipas historikut të GitHub. |
+| Agon Uka | Kontribut në zhvillimin e faqeve, përmbajtjen turistike, dizajnin dhe funksionalitetet JavaScript. | Të plotësohen sipas historikut të GitHub. |
+| Të dy anëtarët | Planifikimi i projektit, diskutimi i ideve, bashkëpunimi në zhvillim, testimi dhe përmirësimi i funksionaliteteve. | Commit-et e realizuara gjatë punës së përbashkët. |
+
+**Puna e përbashkët:** Të dy anëtarët kanë bashkëpunuar në organizimin e projektit, përzgjedhjen e përmbajtjes turistike, përmirësimin e dizajnit dhe testimin e funksionaliteteve për të siguruar që ueb-faqja të funksionojë siç duhet.
+
+---
+
+## 6. Burimet e fotografive, materialeve dhe kodit
+
+Gjatë realizimit të projektit janë përdorur burime të ndryshme online për sigurimin e fotografive, informacioneve dhe referencave teknike.
+
+### 6.1. Burimet e fotografive
+
+- **Google Images** – Është përdorur për kërkimin dhe përzgjedhjen e fotografive të qyteteve, monumenteve, vendeve historike dhe destinacioneve turistike të Kosovës.
+- **Pinterest** – Është përdorur për gjetjen e fotografive dhe materialeve vizuale që ndihmojnë në paraqitjen estetike të projektit.
+
+Fotografitë janë përzgjedhur dhe përshtatur sipas nevojave të dizajnit dhe përmbajtjes së ueb-faqes.
+
+### 6.2. Burimet e informacionit
+
+- Materiale informative online rreth turizmit në Kosovë.
+- Ueb-faqe dhe burime publike që përmbajnë informacione për qytetet, kulturën, historinë dhe atraksionet turistike të Kosovës.
+
+### 6.3. Burimet e kodit dhe dokumentacionit
+
+- **W3Schools** – Për referenca dhe shembuj të HTML, CSS dhe JavaScript.
+- **MDN Web Docs** – Për dokumentacionin teknik dhe sqarimin e funksionaliteteve të teknologjive web.
+
+---
+
+## 7. Përdorimi i Inteligjencës Artificiale (AI)
+
+Gjatë zhvillimit të projektit është përdorur pjesërisht Inteligjenca Artificiale përmes mjetit **ChatGPT (OpenAI)**.
+
+Përdorimi i AI-së ka qenë i kufizuar në pika të caktuara të projektit, me një ndarje të përafërt prej **50% punë e realizuar nga studentët dhe 50% ndihmë nga AI**.
+
+### Pjesët ku është përdorur AI:
+
+- Sugjerime për organizimin dhe strukturimin e faqeve HTML.
+- Ndihmë në disa pjesë të kodit CSS për dizajnin, ngjyrat dhe paraqitjen vizuale.
+- Sugjerime dhe ndihmë në disa funksionalitete JavaScript.
+- Identifikimi dhe korrigjimi i disa gabimeve të mundshme në kod.
+- Ndihmë në organizimin e dokumentacionit dhe përshkrimin e projektit.
+
+### Verifikimi dhe ndryshimet e bëra nga studentët
+
+Studentët kanë marrë pjesë drejtpërdrejt në zhvillimin dhe realizimin e projektit. Sugjerimet dhe kodet e gjeneruara me ndihmën e AI-së janë shqyrtuar, testuar dhe përshtatur sipas kërkesave të projektit.
+
+Studentët kanë bërë ndryshime në strukturën e kodit, dizajnin, ngjyrat, përmbajtjen dhe funksionalitetet, duke kontrolluar nëse pjesët e realizuara funksionojnë siç duhet.
+
+AI është përdorur si mjet ndihmës gjatë procesit të zhvillimit dhe jo si zëvendësim i angazhimit dhe punës së studentëve.
+
+---
+
+## 8. Përfundimi
+
+Projekti **“Udhëto në Kosovë”** paraqet një platformë turistike që synon të promovojë bukuritë natyrore, kulturore dhe historike të Kosovës.
+
+Gjatë realizimit të këtij projekti janë zbatuar njohuritë e fituara në lëndën Programimi në Web, duke përdorur HTML, CSS dhe JavaScript.
+
+Përmes këtij projekti janë zhvilluar aftësitë në programim, dizajnimin e ueb-faqeve, zgjidhjen e problemeve dhe bashkëpunimin në grup.
+
+Ky projekt përfaqëson një përvojë praktike në krijimin e një ueb-faqeje funksionale dhe interaktive, duke kombinuar dizajnin modern me informacione turistike për Kosovën.
